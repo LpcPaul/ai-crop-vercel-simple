@@ -1,0 +1,38 @@
+import type { Locale } from "~/config/i18n-config";
+import { getDictionary } from "~/lib/get-dictionary";
+import type { MarketingConfig } from "~/types";
+
+export const getMarketingConfig = async ({
+  params: { lang },
+}: {
+  params: {
+    lang: Locale;
+  };
+}): Promise<MarketingConfig> => {
+  const dict = await getDictionary(lang);
+  return {
+    mainNav: [
+      {
+        title: "Libra AI",
+        href: "https://libra.dev/",
+      },
+      {
+        title: dict.marketing.main_nav_features,
+        href: `/#features`,
+      },
+      // Hidden for v1.0 launch - no pricing/payment features
+      // {
+      //   title: dict.marketing.main_nav_pricing,
+      //   href: `/pricing`,
+      // },
+      {
+        title: dict.marketing.main_nav_blog,
+        href: `/blog`,
+      },
+      {
+        title: dict.marketing.main_nav_documentation,
+        href: `/docs`,
+      },
+    ],
+  };
+};

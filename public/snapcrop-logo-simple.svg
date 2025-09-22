@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Orange background with rounded corners -->
+  <rect width="512" height="512" rx="80" ry="80" fill="#FF6B35"/>
+
+  <!-- Simplified white scissors icon for small sizes -->
+  <g fill="white" stroke="white" stroke-width="8">
+    <!-- Left scissor blade -->
+    <circle cx="160" cy="200" r="40" fill="white"/>
+    <circle cx="160" cy="200" r="25" fill="#FF6B35"/>
+    <rect x="140" y="220" width="40" height="100" rx="20" fill="white"/>
+
+    <!-- Right scissor blade -->
+    <circle cx="352" cy="200" r="40" fill="white"/>
+    <circle cx="352" cy="200" r="25" fill="#FF6B35"/>
+    <rect x="332" y="220" width="40" height="100" rx="20" fill="white"/>
+
+    <!-- Center connecting line -->
+    <line x1="200" y1="200" x2="312" y2="200" stroke="white" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Pivot point -->
+    <circle cx="256" cy="200" r="8" fill="white"/>
+
+    <!-- Cutting edges -->
+    <path d="M 160 160 L 240 240 M 352 160 L 272 240" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
